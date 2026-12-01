@@ -1,0 +1,12 @@
+# Netlify 用の設定
+# 公開対象は public/ フォルダのみ（CLAUDE.md・README.md 等はここに含まれないので非公開）
+[build]
+  publish = "public"
+
+# 簡単なセキュリティ向上ヘッダ（任意）
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "SAMEORIGIN"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
